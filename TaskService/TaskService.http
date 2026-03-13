@@ -1,0 +1,19 @@
+@TaskService_HostAddress = http://localhost:8080
+
+GET {{TaskService_HostAddress}}/api/tasks
+Accept: application/json
+
+###
+
+POST {{TaskService_HostAddress}}/api/tasks/bug
+Content-Type: application/json
+
+{
+  "title": "Payments API error",
+  "severityLevel": 2
+}
+
+###
+
+PUT {{TaskService_HostAddress}}/api/tasks/{{taskId}}/complete
+Accept: application/json

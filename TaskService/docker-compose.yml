@@ -1,0 +1,9 @@
+version: "3.9"
+
+services:
+  taskservice:
+    build:
+      context: .
+      dockerfile: TaskService/Dockerfile
+    ports:
+      - "8080:8080"
